@@ -122,6 +122,42 @@ header {
 
 .btn {
   border: 1px solid #fff;
+  border-radius: 999px;          /* Creates the cylinder  pill shape */
+  padding: 9px 22px;               /* Slightly wider pading looks better on pill shapes */
+  font-weight: 700;
+  font-size: 14px;
+  background: transparent;
+  color: #fff;
+  text-decoration: none;     /* Removes  underline */
+  cursor: pointer;
+  display: inline-block;
+  font-family: inherit;
+  white-space: nowrap;
+  transition: all 0.2s ease; /* Smooth hover animation */
+}
+
+.btn:hover {
+  background: #fff;
+  color: var(--navy);
+  text-decoration: none;     /* Keeps underline hidden on hover */
+} 
+
+.btn.red {
+  background: var(--red);
+  border-color: var(--red);
+  color: #fff;
+}
+
+.btn.red:hover {
+  background: #c51f24;
+  border-color: #c51f24;
+  color: #fff;
+}
+
+
+
+/* .btn {
+  border: 1px solid #fff;
   padding: 9px 16px;
   font-weight: 700;
   font-size: 14px;
@@ -136,7 +172,7 @@ header {
 .btn:hover {
   background: #fff;
   color: var(--navy);
-}
+} 
 
 .btn.red {
   background: var(--red);
@@ -148,7 +184,7 @@ header {
   background: #c51f24;
   border-color: #c51f24;
   color: #fff;
-}
+} */
 
 .btn.white-cta {
   background: #fff;
