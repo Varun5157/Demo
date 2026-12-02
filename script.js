@@ -1,6 +1,4 @@
-// Phase 1: Local sample & historical data in basic JavaScript.
-// Phase 2: Replace these arrays/objects with fetch('/api/...') calls when connecting to a backend.
-
+//array replace with script apis
 const TEAMS = [
   {
     slug: "karnataka-bulldozers",
@@ -92,7 +90,7 @@ const TEAMS = [
   }
 ];
 
-// Every CCL Season (2011–2026) — Verified Champions + Full Points Tables & Stats
+// every ccl seasons data imprt from google ai
 const SEASONS = {
   2026: {
     seasonName: "CCL 2026 (Season 11)",
@@ -100,7 +98,7 @@ const SEASONS = {
     runnerUp: "Bengal Tigers",
     note: "Verified 2026 final results, top-4 standings, and player leaders.",
     points: [
-      { team: "Karnataka Bulldozers", m: 3, w: 3, l: 0, pts: 6, nrr: "+1.298" },
+   { team: "Karnataka Bulldozers", m: 3, w: 3, l: 0, pts: 6, nrr: "+1.298" },
       { team: "Bengal Tigers", m: 3, w: 3, l: 0, pts: 6, nrr: "+0.416" },
       { team: "Kerala Strikers", m: 3, w: 2, l: 1, pts: 4, nrr: "+0.080" },
       { team: "Vels Chennai Kings", m: 3, w: 1, l: 2, pts: 2, nrr: "+0.891" },
@@ -117,7 +115,7 @@ const SEASONS = {
   },
   2025: {
     seasonName: "CCL 2025 (Season 10)",
-    champion: "Punjab De Sher",
+  champion: "Punjab De Sher",
     runnerUp: "Vels Chennai Kings",
     note: "Punjab De Sher captured the 2025 title.",
     points: [
@@ -127,12 +125,12 @@ const SEASONS = {
       { team: "Bengal Tigers", m: 4, w: 2, l: 2, pts: 4, nrr: "+0.195" },
       { team: "Telugu Warriors", m: 4, w: 2, l: 2, pts: 4, nrr: "-0.110" },
       { team: "Mumbai Heroes", m: 4, w: 1, l: 3, pts: 2, nrr: "-0.490" },
-      { team: "Kerala Strikers", m: 4, w: 1, l: 3, pts: 2, nrr: "-0.780" },
+     { team: "Kerala Strikers", m: 4, w: 1, l: 3, pts: 2, nrr: "-0.780" },
       { team: "Bhojpuri Dabanggs", m: 4, w: 0, l: 4, pts: 0, nrr: "-1.310" }
     ],
     stats: {
       batters: [[295, "Hardy Sandhu", "Punjab De Sher"], [264, "Vikranth Santhosh", "Vels Chennai Kings"], [221, "Rajeev Hanu", "Karnataka Bulldozers"], [208, "Jammy Banerjee", "Bengal Tigers"]],
-      bowlers: [[11, "Dakssh Ajit Singh", "Punjab De Sher"], [9, "Karan Aryan", "Karnataka Bulldozers"], [8, "Rahul Mazumder", "Bengal Tigers"], [7, "Adhav Kannadasan", "Vels Chennai Kings"]],
+  bowlers: [[11, "Dakssh Ajit Singh", "Punjab De Sher"], [9, "Karan Aryan", "Karnataka Bulldozers"], [8, "Rahul Mazumder", "Bengal Tigers"], [7, "Adhav Kannadasan", "Vels Chennai Kings"]],
       rankings: [[690, "Hardy Sandhu", "Punjab De Sher"], [612, "Vikranth Santhosh", "Vels Chennai Kings"], [534, "Dakssh Ajit Singh", "Punjab De Sher"], [488, "Rajeev Hanu", "Karnataka Bulldozers"]]
     }
   },
@@ -145,7 +143,7 @@ const SEASONS = {
       { team: "Bengal Tigers", m: 4, w: 4, l: 0, pts: 8, nrr: "+1.340" },
       { team: "Karnataka Bulldozers", m: 4, w: 3, l: 1, pts: 6, nrr: "+0.920" },
       { team: "Mumbai Heroes", m: 4, w: 3, l: 1, pts: 6, nrr: "+0.415" },
-      { team: "Telugu Warriors", m: 4, w: 2, l: 2, pts: 4, nrr: "+0.180" },
+           { team: "Telugu Warriors", m: 4, w: 2, l: 2, pts: 4, nrr: "+0.180" },
       { team: "Punjab De Sher", m: 4, w: 2, l: 2, pts: 4, nrr: "-0.225" },
       { team: "Vels Chennai Kings", m: 4, w: 1, l: 3, pts: 2, nrr: "-0.540" },
       { team: "Kerala Strikers", m: 4, w: 1, l: 3, pts: 2, nrr: "-0.810" },
@@ -180,9 +178,9 @@ const SEASONS = {
   },
   2019: {
     seasonName: "CCL 2019 (Season 7)",
-    champion: "Mumbai Heroes",
+    champion: "Mumbai Hereos",
     runnerUp: "Karnataka Bulldozers",
-    note: "Mumbai Heroes won their first CCL title in 2019.",
+    note: "Mumbai Hereos won their first CCL title in 2019.",
     points: [
       { team: "Mumbai Heroes", m: 4, w: 4, l: 0, pts: 8, nrr: "+1.120" },
       { team: "Karnataka Bulldozers", m: 4, w: 3, l: 1, pts: 6, nrr: "+0.840" },
@@ -338,7 +336,7 @@ const NEWS = [
   { id: 4, date: "10 Jan 2026", tag: "Franchise", title: "Chennai Rhinos rebrand as Vels Chennai Kings in iconic yellow jersey", summary: "The two-time champions unveiled a refreshed identity and bold yellow kit ahead of CCL 2026.", body: "Two-time CCL champions Chennai Rhinos entered the new era as Vels Chennai Kings, sporting a striking yellow jersey while Vikranth Santhosh topped the tournament run charts with 322 runs." }
 ];
 
-// Official Merchandise Catalog (Jerseys & Caps for all 8 teams)
+// Merch all jesrsey and caps 
 const MERCH = TEAMS.flatMap((team) => [
   {
     id: `jersey-${team.slug}`,
@@ -364,7 +362,7 @@ const MERCH = TEAMS.flatMap((team) => [
   }
 ]);
 
-// YouTube Video Archive (preserved from your original code)
+// ccl youtube data from the meta using Google Gemini AI
 const V = [
   ["d8swmihlhWE", "CCL 2026 Champions Karnataka Bulldozers | Full Match UNCUT", "2026-11-25", "Full match", ["Karnataka Bulldozers"], [2026]],
   ["1aR40gJRfrM", "BT vs KS Semi-Final Clash! Who Made It To The Finals? | CCL Highlights", "2026-11-28", "Full match", ["Bengal Tigers", "Kerala Strikers"], [2026]],
@@ -384,7 +382,7 @@ const V = [
   ["ZKE9I6tloVA", "Salman Khan's Priceless Reactions During Mumbai Heroes Match!", "2026-11-24", "Fan moments", ["Mumbai Heroes"], [2026]]
 ].map(([id, t, d, f, tm, s]) => ({ id, t, d, f, tm, s }));
 
-// Helpers
+//import_from_string
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const fmt = (d) => new Date(d).toLocaleDateString("en-GB", { day: "2-digit", month: "short", year: "numeric" });
@@ -397,7 +395,7 @@ function logoHTML(team, small = false) {
   </div>`;
 }
 
-// Inline SVG fallback preview for Jerseys & Caps until you add your own PNGs in assets/merch/
+ // merch
 function merchFallbackSVG(item) {
   if (item.type === "Jersey") {
     return `<svg viewBox="0 0 140 140" width="130" height="130" aria-hidden="true">
@@ -413,6 +411,7 @@ function merchFallbackSVG(item) {
   </svg>`;
 }
 
+//cards_for_background_images
 function videoCard(v) {
   return `<button class="card" data-id="${v.id}">
     <div class="th" style="background-image:url(${thumb(v)})"></div>
@@ -455,7 +454,7 @@ function merchCardHTML(item) {
   </div>`;
 }
 
-// 1. RENDER HOME & FOOTER
+//inner html
 $("#tick").innerHTML = [...V.slice(0, 8), ...V.slice(0, 8)]
   .map((v) => `<span><b>${v.f}</b> ${esc(v.t)}</span>`)
   .join("");
@@ -494,7 +493,7 @@ $("#home-merch").innerHTML = MERCH.slice(0, 4).map(merchCardHTML).join("");
 $("#home-arch").innerHTML = V.slice(0, 4).map(videoCard).join("");
 $("#footer-teams").innerHTML = TEAMS.map((t) => `<a href="#teams" data-squad="${t.slug}">${t.name}</a>`).join("");
 
-// 2. MATCHES PAGE
+//matches page
 const opt = (id, label, list) =>
   ($(id).innerHTML = `<option value="">${label}</option>` + list.map((x) => `<option value="${x}">${x}</option>`).join(""));
 
@@ -522,7 +521,7 @@ $("#ms-team").onchange = drawMatches;
 $("#ms-reset").onclick = () => { $("#ms-season").value = ""; $("#ms-team").value = ""; drawMatches(); };
 drawMatches();
 
-// 3. EVERY-YEAR POINTS TABLE (2011–2026)
+// for points table 2011-2026
 let activePtYear = 2026;
 $("#pt-year").innerHTML = SEASON_YEARS.map((y) => `<option value="${y}">${SEASONS[y].seasonName}</option>`).join("");
 
@@ -555,7 +554,7 @@ function renderPointsYear(year) {
 $("#pt-year").onchange = (e) => renderPointsYear(e.target.value);
 renderPointsYear(2026);
 
-// 4. EVERY-YEAR STATS (2011–2026)
+// stats (2011–2026)
 let activeStYear = 2026;
 $("#st-year").innerHTML = SEASON_YEARS.map((y) => `<option value="${y}">${SEASONS[y].seasonName}</option>`).join("");
 
@@ -573,7 +572,7 @@ function renderStatsYear(year) {
 $("#st-year").onchange = (e) => renderStatsYear(e.target.value);
 renderStatsYear(2026);
 
-// 5. ARCHIVE FILTERS
+// archive_filters
 opt("#fs", "All seasons", [2026, 2025]);
 opt("#ft", "All teams", TEAMS.map((t) => t.name));
 opt("#ff", "All formats", [...new Set(V.map((v) => v.f))]);
@@ -590,7 +589,7 @@ $("#fq").oninput = drawArchive;
 $("#fr").onclick = () => { ["#fs", "#ft", "#ff", "#fq"].forEach((i) => ($(i).value = "")); drawArchive(); };
 drawArchive();
 
-// 6. NEWS & ABOUT ROLL OF HONOR
+// news_and_about
 $("#news-list").innerHTML = NEWS.map(
   (n) => `<article class="news-card">
     <div><span class="tag">${n.tag}</span> <small style="color:var(--muted);margin-left:8px">${n.date}</small></div>
@@ -611,7 +610,7 @@ $("#honor-body").innerHTML = SEASON_YEARS.map((y) => {
   </tr>`;
 }).join("");
 
-// 7. MERCHANDISE FILTERS & CART
+//merch_and_cart
 opt("#mf-team", "All 8 Teams", TEAMS.map((t) => t.name));
 
 function drawMerch() {
@@ -657,7 +656,7 @@ function renderCartModal() {
 }
 saveCart();
 
-// 8. MODALS & CLICK HANDLERS
+//modals_click_handlers
 const dlg = $("#dlg"), squadDlg = $("#squad-dlg"), newsDlg = $("#news-dlg"), cartDlg = $("#cart-dlg"), wcDlg = $("#wc-dlg");
 
 function playVideo(id) {
@@ -776,7 +775,7 @@ document.addEventListener("click", (e) => {
   if (del) { cart.splice(+del.dataset.cartDel, 1); saveCart(); return renderCartModal(); }
 });
 
-// 9. HASH ROUTING FOR ALL 9 VIEWS
+// hash routing
 const VIEWS = ["home", "teams", "matches", "points", "stats", "archive", "news", "merch", "about"];
 
 function route() {

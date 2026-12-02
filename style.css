@@ -1,3 +1,4 @@
+/* mostly css code made with the help of copilot */
 :root {
   --navy: #14124a;
   --ink: #0c0a33;
@@ -122,25 +123,25 @@ header {
 
 .btn {
   border: 1px solid #fff;
-  border-radius: 999px;          /* Creates the cylinder  pill shape */
-  padding: 9px 22px;               /* Slightly wider pading looks better on pill shapes */
+  border-radius: 999px; /* update normal line to capsule shape */
+  padding: 9px 22px; /*widerpads */
   font-weight: 700;
   font-size: 14px;
   background: transparent;
   color: #fff;
-  text-decoration: none;     /* Removes  underline */
+  text-decoration: none; /*  */
   cursor: pointer;
   display: inline-block;
   font-family: inherit;
   white-space: nowrap;
-  transition: all 0.2s ease; /* Smooth hover animation */
+  transition: all 0.2s ease; /*  */
 }
 
 .btn:hover {
   background: #fff;
   color: var(--navy);
-  text-decoration: none;     /* Keeps underline hidden on hover */
-} 
+  text-decoration: none;
+}
 
 .btn.red {
   background: var(--red);
@@ -153,8 +154,6 @@ header {
   border-color: #c51f24;
   color: #fff;
 }
-
-
 
 /* .btn {
   border: 1px solid #fff;
@@ -211,7 +210,7 @@ header {
   flex-wrap: wrap;
 }
 
-/* Ticker */
+/*ticker*/
 .ticker {
   background: #0f0d3d;
   border-bottom: 1px solid var(--line);
@@ -248,8 +247,16 @@ header {
 
 .bg {
   background:
-    radial-gradient(900px 300px at 85% 0, rgba(242, 106, 27, 0.26), transparent 70%),
-    radial-gradient(700px 400px at 0 40%, rgba(120, 40, 200, 0.26), transparent 70%),
+    radial-gradient(
+      900px 300px at 85% 0,
+      rgba(242, 106, 27, 0.26),
+      transparent 70%
+    ),
+    radial-gradient(
+      700px 400px at 0 40%,
+      rgba(120, 40, 200, 0.26),
+      transparent 70%
+    ),
     var(--ink);
   min-height: 75vh;
 }
@@ -270,7 +277,7 @@ header {
   margin-top: 4px;
 }
 
-/* Home Hero & Panels */
+/* home page&panels*/
 .feature {
   display: grid;
   grid-template-columns: 1.6fr 1fr 1fr;
@@ -361,7 +368,7 @@ header {
   color: var(--muted);
 }
 
-/* Wild Card Strip */
+/* wildCards */
 .strip {
   background: linear-gradient(100deg, #7a1020, #e0262b 45%, var(--orange));
   margin: 6px 0 34px;
@@ -406,7 +413,7 @@ header {
   margin-bottom: 3px;
 }
 
-/* Blocks & Grids */
+/*blocksGrids*/
 section.blk {
   padding: 12px 0 34px;
 }
@@ -431,7 +438,7 @@ section.blk {
   gap: 16px;
 }
 
-/* Team Cards with Logos */
+/*teeamCardsLogos*/
 .team-card {
   padding: 18px;
   border-bottom: 4px solid var(--orange);
@@ -493,7 +500,7 @@ section.blk {
   color: #ffd166;
 }
 
-/* Points Cards & Full Table */
+/*pointsTable*/
 .pt {
   background: #fff;
   color: var(--navy);
@@ -617,7 +624,7 @@ section.blk {
   font-weight: 700;
 }
 
-/* Stats */
+/*stats*/
 .stats {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -656,7 +663,7 @@ section.blk {
   color: #555;
 }
 
-/* Matches */
+/*matches*/
 .match-list {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
@@ -700,7 +707,7 @@ section.blk {
   color: #d8d6ff;
 }
 
-/* Merchandise */
+/*merch*/
 .merch-card {
   background: #fff;
   color: var(--navy);
@@ -769,7 +776,7 @@ section.blk {
   margin-top: auto;
 }
 
-/* News & About */
+/*news_about*/
 .news-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -815,7 +822,7 @@ section.blk {
   color: #e4e2ff;
 }
 
-/* Filters & Archive */
+/*filters&archive*/
 .filters {
   display: flex;
   gap: 12px;
@@ -892,7 +899,7 @@ input[type="email"] {
   color: var(--muted);
 }
 
-/* Modals */
+/*modalsForbody*/
 dialog {
   border: 0;
   padding: 0;
@@ -1004,7 +1011,7 @@ dialog iframe {
   font-size: 14px;
 }
 
-/* Footer */
+/*footer&header*/
 footer {
   border-top: 1px solid var(--line);
   margin-top: 20px;
