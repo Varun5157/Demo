@@ -209,15 +209,14 @@ const SEASONS = {
     runnerUp: "Vels Chennai Kings",
     note: "Punjab De Sher captured the 2025 title.",
     points: [
-      { team: "Punjab De Sher", m: 4, w: 4, l: 0, pts: 8, nrr: "+1.182" },
-      { team: "Vels Chennai Kings", m: 4, w: 3, l: 1, pts: 6, nrr: "+0.745" },
-      { team: "Karnataka Bulldozers", m: 4, w: 3, l: 1, pts: 6, nrr: "+0.612" },
-      { team: "Bengal Tigers", m: 4, w: 2, l: 2, pts: 4, nrr: "+0.195" },
-      { team: "Telugu Warriors", m: 4, w: 2, l: 2, pts: 4, nrr: "-0.110" },
-      { team: "Mumbai Heroes", m: 4, w: 1, l: 3, pts: 2, nrr: "-0.490" },
-      { team: "Kerala Strikers", m: 4, w: 1, l: 3, pts: 2, nrr: "-0.780" },
-      { team: "Bhojpuri Dabanggs", m: 4, w: 0, l: 4, pts: 0, nrr: "-1.310" },
-    ],
+          { team: "Bengal Tigers", m: 4, w: 4, l: 0, pts: 8, nrr: "+0.846" },
+          { team: "Karnataka Bulldozers", m: 4, w: 3, l: 1, pts: 6, nrr: "+2.119" },
+          { team: "Chennai Rhinos", m: 4, w: 2, l: 2, pts: 4, nrr: "-0.074" },
+          { team: "Punjab De Sher", m: 4, w: 2, l: 2, pts: 4, nrr: "-0.379" },
+          { team: "Bhojpuri Dabanggs", m: 4, w: 1, l: 3, pts: 2, nrr: "+0.171" },
+          { team: "Telugu Warriors", m: 4, w: 1, l: 3, pts: 2, nrr: "-0.998" },
+          { team: "Mumbai Heroes", m: 4, w: 1, l: 3, pts: 2, nrr: "-1.734" }
+          ],
     stats: {
       batters: [
         [295, "Hardy Sandhu", "Punjab De Sher"],
@@ -245,14 +244,14 @@ const SEASONS = {
     runnerUp: "Karnataka Bulldozers",
     note: "Bengal Tigers lifted their maiden CCL championship in 2024.",
     points: [
-      { team: "Bengal Tigers", m: 4, w: 4, l: 0, pts: 8, nrr: "+1.340" },
-      { team: "Karnataka Bulldozers", m: 4, w: 3, l: 1, pts: 6, nrr: "+0.920" },
-      { team: "Mumbai Heroes", m: 4, w: 3, l: 1, pts: 6, nrr: "+0.415" },
-      { team: "Telugu Warriors", m: 4, w: 2, l: 2, pts: 4, nrr: "+0.180" },
-      { team: "Punjab De Sher", m: 4, w: 2, l: 2, pts: 4, nrr: "-0.225" },
-      { team: "Vels Chennai Kings", m: 4, w: 1, l: 3, pts: 2, nrr: "-0.540" },
-      { team: "Kerala Strikers", m: 4, w: 1, l: 3, pts: 2, nrr: "-0.810" },
-      { team: "Bhojpuri Dabanggs", m: 4, w: 0, l: 4, pts: 0, nrr: "-1.280" },
+      { team: "Karnataka Bulldozers", m: 4, w: 3, l: 1, pts: 6, nrr: "+1.375" },
+  { team: "Bengal Tigers", m: 4, w: 3, l: 1, pts: 6, nrr: "+1.250" },
+  { team: "Chennai Rhinos", m: 4, w: 3, l: 1, pts: 6, nrr: "+0.934" },
+  { team: "Mumbai Heroes", m: 4, w: 3, l: 1, pts: 6, nrr: "+0.462" },
+  { team: "Telugu Warriors", m: 4, w: 3, l: 1, pts: 6, nrr: "+0.456" },
+  { team: "Kerala Strikers", m: 4, w: 1, l: 3, pts: 2, nrr: "-1.224" },
+  { team: "Bhojpuri Dabanggs", m: 4, w: 0, l: 4, pts: 0, nrr: "-1.560" },
+  { team: "Punjab De Sher", m: 4, w: 0, l: 4, pts: 0, nrr: "-1.815" }
     ],
     stats: {
       batters: [
@@ -281,14 +280,14 @@ const SEASONS = {
     runnerUp: "Bhojpuri Dabanggs",
     note: "Telugu Warriors clinched their 3rd CCL trophy in 2023.",
     points: [
-      { team: "Telugu Warriors", m: 4, w: 4, l: 0, pts: 8, nrr: "+1.410" },
-      { team: "Bhojpuri Dabanggs", m: 4, w: 3, l: 1, pts: 6, nrr: "+0.805" },
-      { team: "Karnataka Bulldozers", m: 4, w: 3, l: 1, pts: 6, nrr: "+0.690" },
-      { team: "Mumbai Heroes", m: 4, w: 2, l: 2, pts: 4, nrr: "+0.055" },
-      { team: "Punjab De Sher", m: 4, w: 2, l: 2, pts: 4, nrr: "-0.340" },
-      { team: "Bengal Tigers", m: 4, w: 1, l: 3, pts: 2, nrr: "-0.620" },
-      { team: "Vels Chennai Kings", m: 4, w: 1, l: 3, pts: 2, nrr: "-0.880" },
-      { team: "Kerala Strikers", m: 4, w: 0, l: 4, pts: 0, nrr: "-1.120" },
+       { team: "Karnataka Bulldozers", m: 4, w: 4, l: 0, pts: 8, nrr: "+2.438" },
+  { team: "Bhojpuri Dabanggs", m: 4, w: 4, l: 0, pts: 8, nrr: "+2.175" },
+  { team: "Mumbai Heroes", m: 4, w: 3, l: 1, pts: 6, nrr: "-0.407" },
+  { team: "Telugu Warriors", m: 4, w: 2, l: 2, pts: 4, nrr: "+0.746" },
+  { team: "Chennai Rhinos", m: 4, w: 2, l: 2, pts: 4, nrr: "+0.561" },
+  { team: "Punjab De Sher", m: 4, w: 1, l: 3, pts: 2, nrr: "-1.689" },
+  { team: "Bengal Tigers", m: 4, w: 0, l: 4, pts: 0, nrr: "-1.276" },
+  { team: "Kerala Strikers", m: 4, w: 0, l: 4, pts: 0, nrr: "-2.407" }
     ],
     stats: {
       batters: [
@@ -317,12 +316,12 @@ const SEASONS = {
     runnerUp: "Karnataka Bulldozers",
     note: "Mumbai Hereos won their first CCL title in 2019.",
     points: [
-      { team: "Mumbai Heroes", m: 4, w: 4, l: 0, pts: 8, nrr: "+1.120" },
-      { team: "Karnataka Bulldozers", m: 4, w: 3, l: 1, pts: 6, nrr: "+0.840" },
-      { team: "Telugu Warriors", m: 4, w: 2, l: 2, pts: 4, nrr: "+0.310" },
-      { team: "Bhojpuri Dabanggs", m: 4, w: 2, l: 2, pts: 4, nrr: "-0.080" },
-      { team: "Bengal Tigers", m: 4, w: 1, l: 3, pts: 2, nrr: "-0.590" },
-      { team: "Vels Chennai Kings", m: 4, w: 0, l: 4, pts: 0, nrr: "-1.150" },
+       { team: "Mumbai Heroes", m: 3, w: 3, l: 0, pts: 6, nrr: null },
+  { team: "Karnataka Bulldozers", m: 3, w: 2, l: 1, pts: 4, nrr: null },
+  { team: "Bengal Tigers", m: 3, w: 2, l: 1, pts: 4, nrr: null },
+  { team: "Bhojpuri Dabanggs", m: 3, w: 1, l: 1, pts: 3, nrr: null }, 
+  { team: "Telugu Warriors", m: 3, w: 0, l: 3, pts: 0, nrr: null },
+  { team: "Punjab De Sher", m: 3, w: 0, l: 2, pts: 1, nrr: null }
     ],
     stats: {
       batters: [
@@ -535,7 +534,7 @@ const SEASONS = {
   },
 };
 
-const SEASON_YEARS = Object.keys(SEASONS).map(Number).sort((a, b) => a - b);
+const SEASON_YEARS = Object.keys(SEASONS).map(Number).sort((a, b) => b - a);
 
 const MATCHES = [
   {
