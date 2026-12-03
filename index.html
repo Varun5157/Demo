@@ -1,566 +1,579 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>CCL Demo – Celebrity Cricket League</title>
-    <link rel="icon" href="assets/CCLLogo.jpg" />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <div class="demo">DEMO – CCL website.</div>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CCL Demo | Celebrity Cricket League</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
 
-    <div class="util">
-      <div class="wrap">
-        <a
-          href="https://share.google/Q3D4fUT5QdMk3MuoO"
-          target="_blank"
-          rel="noopener"
-          >Instagram</a
-        >
-        <a href="https://www.youtube.com/@ccl" target="_blank" rel="noopener"
-          >YouTube</a
-        >
-        <a
-          href="https://share.google/l7EgYeojRisUPatjN"
-          class="r"
-          target="_blank"
-          rel="noopener noreferrer"
-          >Watch live on JioHotstar</a
-        >
+  <!-- Top Scrolling bar Ticker -->
+  <div class="news-ticker">
+   
+    <div class="ticker-track">
+      <div class="ticker-content" id="tickerContent">
+        <span>CCL 2027 Wild Card Phase 2 Trials LIVE NOW across 15 major cities — Register today!</span>
+        <span>•</span>
+        <!-- <span>CCL 2027 Wild Card Phase 2 Trials LIVE NOW across 15 major cities — Register today!</span>
+        <span>•</span> -->
+        <span>Watch all CCL matches live and exclusive on JioHotstar</span>
+        <span>•</span>
+        <span>CCL 2027 Wild Card Phase 2 Trials LIVE NOW across 15 major cities — Register today!</span>
       </div>
     </div>
+  </div>
 
-    <header>
-      <div class="wrap nav">
-        <a href="#home" class="brand">
-          <img
-            src="assets/CCLLogo.jpg"
-            alt="CCL – Celebrity Cricket League"
-            onerror="this.style.display = 'none'"
-          />
-          <span>CCL</span>
-        </a>
-
-        <nav aria-label="Main">
-          <a href="#home" id="n-home">Home</a>
-          <a href="#teams" id="n-teams">Teams</a>
-          <a href="#matches" id="n-matches">Matches</a>
-          <a href="#points" id="n-points">Points Table</a>
-          <a href="#stats" id="n-stats">Stats</a>
-          <a href="#archive" id="n-archive">Archive</a>
-          <a href="#news" id="n-news">News</a>
-          <a href="#merch" id="n-merch">Merchandise</a>
-          <a href="#about" id="n-about">About Us</a>
-        </nav>
-
-        <div class="nav-actions">
-          <button class="btn" id="open-cart" type="button">
-            Cart (<span id="cart-count">0</span>)
-          </button>
-          <button class="btn red" id="open-wc" type="button">
-            Wild Card 2027
-          </button>
+  <!--copy  ipl Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="brand" data-nav="home">
+        <img src="assets/CCLLogo.jpg" alt="CCL Logo" onerror="this.style.display='none'" />
+        <div class="brand-text">
+          <span class="brand-title">CCL</span>
+          <span class="brand-sub">CELEBRITY CRICKET LEAGUE</span>
         </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#news" class="nav-item" data-nav="news">News</a>
+        <a href="#videos" class="nav-item" data-nav="videos">Videos</a>
+        <a href="#matches" class="nav-item" data-nav="matches">Matches</a>
+        <a href="#teams" class="nav-item" data-nav="teams">Teams</a>
+        <a href="#wildcard" class="nav-item highlight-link" data-nav="wildcard">Wild Card</a>
+
+        <div class="dropdown">
+          <button type="button" class="nav-item dropdown-btn" id="moreMenuBtn">
+            More <span class="caret">▾</span>
+          </button>
+          <div class="dropdown-menu" id="moreMenu">
+            <a href="#gallery" data-nav="gallery">Gallery</a>
+            <a href="#points" data-nav="points">Points Table</a>
+            <a href="#stats" data-nav="stats">Stats</a>
+            <a href="#merch" data-nav="merch">Merch</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="cart-btn" id="openCartBtn" aria-label="Open cart">
+          <span>cart</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button type="button" class="mobile-toggle" id="mobileToggle" aria-label="Toggle Menu">
+          ☰
+        </button>
       </div>
-    </header>
-
-    <div class="ticker" aria-label="Latest headlines">
-      <div id="tick"></div>
     </div>
+  </header>
 
-    <main class="bg">
-      <!-- 1. HOME -->
-      <div class="view" id="v-home">
-        <div class="wrap">
-          <div class="feature">
-            <article class="hero">
-              <img
-                src="assets/CCLBanner.jpeg"
-                alt="CCL 2026 captains"
-                onerror="this.style.display = 'none'"
-              />
-              <div class="cap">
-                <span class="tag">Champions 2026</span>
-                <h1>Karnataka Bulldozers lift the CCL 2026 trophy</h1>
+  <!-- PAGE 1: HOME (Wild Card) -->
+  <main id="mainContent">
+    <section class="page-view active" data-page="home">
+      <div class="wildcard-section">
+        <div class="container">
+          <div class="wildcard-card">
+            <div class="wildcard-poster">
+              <img src="assets/WildCardLogo.jpg" alt="CCL Wild Card Phase 2 Trials Live Now" />
+            </div>
+            <div class="wildcard-details">
+              <div class="wildcard-intro">
+                <span class="tag-live">● PHASE 2 TRIALS LIVE NOW</span>
+                <h1>YOUR SHOT AT GLORY — PLAY WITH THE STARS</h1>
                 <p>
-                  Watch the full uncut final and every season players records.
-                </p>
-                <p class="btn-row">
-                  <a class="btn hover" href="#archive">Open Archive</a>
-                  <a class="btn" href="#merch">Shop Team Jerseys</a>
+                  Step onto the pitch alongside India's biggest cinema icons in CCL 2027. Open selection trials are underway across
+                  <strong>Ahmedabad, Bengaluru, Hyderabad, Patna, Lucknow, Visakhapatnam, Vijayawada, Chennai, Kolkata, Chandigarh, Trivandrum, Kochi, Delhi, Mumbai, and Pune</strong>.
                 </p>
               </div>
-            </article>
-
-            <aside class="panel">
-              <h2>Top stories</h2>
-              <div id="stories"></div>
-            </aside>
-
-            <aside class="panel">
-              <h2>Latest results</h2>
-              <div id="scores"></div>
-              <a class="btn full-btn" href="#matches">View all matches</a>
-            </aside>
-          </div>
-        </div>
-
-        <div class="strip" id="wildcard">
-          <div class="wrap">
-            <div>
-              <h2>Wild Cards for 2027</h2>
-              <p>
-                Register for ₹1999 and get a chance to play India biggest stars.
-              </p>
-              <p style="margin-top: 14px">
-                <button class="btn white-cta" type="button" data-open-wc>
-                  secure my entry
-                </button>
-              </p>
-            </div>
-            <div class="steps">
-              <div class="step">
-                <b>1. Pay &amp; register</b>complete the 1999 registration form.
-              </div>
-              <div class="step">
-                <b>2. Attend trials</b>Show your cricket skills at your nearest
-                regional city.
-              </div>
-              <div class="step">
-                <b>3. Get selected</b>Join one of the 8 franchises as a Wild
-                Card.
+              <div class="wildcard-cta">
+                <button type="button" class="btn btn-gold open-wildcard-btn">Secure My Entry Now</button>
+                <!-- <a href="#matches" class="btn btn-outline" data-nav="matches">View 2026 Matches</a> -->
+                <a href="#teams" class="btn btn-outline" data-nav="teams">Explore 8 Teams</a>
               </div>
             </div>
           </div>
         </div>
+      </div>
 
-        <div class="wrap">
-          <section class="blk">
-            <div class="hd">
-              <h2>Teams</h2>
-              <a class="btn" href="#teams">View all 8 teams</a>
+      <!--Home Snapshot -->
+      <div class="section">
+        <div class="container">
+          <div class="home-snapshot-grid">
+            <div class="snapshot-card">
+              <div class="snapshot-head">
+                <div>
+                  <span class="kicker">LAST SEASON</span>
+                  <h3>CCL 2026 Final</h3>
+                </div>
+                <a href="#matches" class="text-link" data-nav="matches">All Matches →</a>
+              </div>
+              <div id="homeQuickMatch"></div>
             </div>
-            <div class="row" id="home-teams"></div>
-          </section>
 
-          <section class="blk">
-            <div class="hd">
-              <h2>Points Table (2026)</h2>
-              <a class="btn" href="#points">All years (2011–2026)</a>
+            <div class="snapshot-card">
+              <div class="snapshot-head">
+                <div>
+                  <span class="kicker">STANDINGS</span>
+                  <h3>2026 Top 4 Teams</h3>
+                </div>
+                <a href="#points" class="text-link" data-nav="points">Full Table →</a>
+              </div>
+              <div id="homeQuickPoints"></div>
             </div>
-            <div class="row" id="home-pts"></div>
-          </section>
+          </div>
+        </div>
+      </div>
+    </section>
 
-          <section class="blk">
-            <div class="hd">
-              <h2>Player Stats (2026)</h2>
-              <a class="btn" href="#stats">All years stats</a>
-            </div>
-            <div class="stats" id="home-stats"></div>
-          </section>
-
-          <section class="blk">
-            <div class="hd">
-              <h2>Official Merchandise</h2>
-              <a class="btn" href="#merch">Open Fan Store</a>
-            </div>
-            <div class="row" id="home-merch"></div>
-          </section>
-
-          <section class="blk">
-            <div class="hd">
-              <h2>From the Archive</h2>
-              <a class="btn" href="#archive">Open Archive</a>
-            </div>
-            <div class="grid" id="home-arch" style="padding-bottom: 0"></div>
-          </section>
+    <!-- PAGE 2: WILD CARD TRIALS -->
+    <section class="page-view" data-page="wildcard">
+      <div class="page-banner">
+        <div class="container">
+          <span class="breadcrumb"><a href="#home" data-nav="home"></a>Wild Card</span>
+          <h1>CCL 2027 Wild Card — Phase 2 Trials</h1>
         </div>
       </div>
 
-      <!-- 2. TEAMS -->
-      <div class="view" id="v-teams">
-        <div class="wrap page-pad">
-          <div class="hd">
-            <div>
-              <h2 class="page-title">CCL Franchise Teams</h2>
-              <p class="sub">
-                8 teams representing India’s regional film industries. Click any
-                team to view the squad.
-              </p>
+      <div class="wildcard-section">
+        <div class="container">
+          <div class="wildcard-card">
+            <div class="wildcard-poster">
+              <img src="assets/WildCardLogo.jpg" alt="CCL Wild Card Phase 2 Trials Live Now" />
             </div>
-            <a class="btn" href="#merch">Shop Team Jerseys</a>
+            <div class="wildcard-details">
+              <div class="wildcard-intro">
+                <span class="tag-live">● PHASE 2 TRIALS LIVE NOW</span>
+                <h2>YOUR SHOT AT GLORY — PLAY WITH THE STARS</h2>
+                <p>
+                  Open selection trials are live across 15 major cities:
+                  <strong>Ahmedabad, Bengaluru, Hyderabad, Patna, Lucknow, Visakhapatnam, Vijayawada, Chennai, Kolkata, Chandigarh, Trivandrum, Kochi, Delhi, Mumbai, and Pune</strong>.
+                </p>
+              </div>
+
+              <div class="trial-steps">
+                <div class="step-box">
+                  <span class="step-num">01</span>
+                  <div>
+                    <h4>Pay &amp; Register</h4>
+                    <p>Complete your trial registration for ₹1,499/- and pick your city.</p>
+                  </div>
+                </div>
+                <div class="step-box">
+                  <span class="step-num">02</span>
+                  <div>
+                    <h4>12-Ball Trial Format</h4>
+                    <p>Face 6 powerplay balls + 6 open-field balls in front of CCL coaches.</p>
+                  </div>
+                </div>
+                <div class="step-box">
+                  <span class="step-num">03</span>
+                  <div>
+                    <h4>Join a Franchise</h4>
+                    <p>Top performers get drafted into official CCL 2027 team squads.</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="wildcard-cta">
+                <button type="button" class="btn btn-gold open-wildcard-btn">Secure My Entry Now</button>
+                <span class="fee-note">Registration Fee: ₹1,499 (All-Inclusive)</span>
+              </div>
+            </div>
           </div>
-          <div class="row" id="all-teams"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 3: TEAMS & SQUADS -->
+    <section class="page-view" data-page="teams">
+      <div class="page-banner">
+        <div class="container">
+          <span class="breadcrumb"><a href="#home" data-nav="home"></a>Teams</span>
+          <h1>CCL Teams &amp; Squads</h1>
         </div>
       </div>
 
-      <!-- 3. MATCHES -->
-      <div class="view" id="v-matches">
-        <div class="wrap page-pad">
-          <div class="hd">
+      <div class="section">
+        <div class="container">
+          <div class="section-head">
             <div>
-              <h2 class="page-title">Matches &amp; Results</h2>
-              <p class="sub">
-                Filter fixtures and past finals by season or franchise.
-              </p>
+              <span class="kicker">FRANCHISES</span>
+              <h2>Select a Franchise</h2>
             </div>
+            <p class="sub-note">Click any team card to view its captain and full squad</p>
           </div>
-          <div class="filters">
-            <select
-              id="ms-season"
-              aria-label="Filter matches by season"
-            ></select>
-            <select id="ms-team" aria-label="Filter matches by team"></select>
-            <button class="btn" id="ms-reset" type="button">Reset</button>
+
+          <div class="teams-grid" id="teamsGrid"></div>
+
+          <div class="squad-panel" id="squadPanel">
+            <div class="squad-header" id="squadHeader"></div>
+            <div class="squad-grid" id="squadGrid"></div>
           </div>
-          <div class="match-list" id="match-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 4: MATCHES  -->
+    <section class="page-view" data-page="matches">
+      <div class="page-banner">
+        <div class="container">
+          <span class="breadcrumb"><a href="#home" data-nav="home"></a>Matches</span>
+          <h1>Matches — Fixtures &amp; Results</h1>
         </div>
       </div>
 
-      <!-- 4. POINTS TABLE (EVERY YEAR 2011–2026) -->
-      <div class="view" id="v-points">
-        <div class="wrap page-pad">
-          <div class="hd">
+      <div class="section">
+        <div class="container">
+          <div class="section-head">
             <div>
-              <h2 class="page-title">Points Table by Season</h2>
-              <p class="sub" id="pt-subtitle">
-                Select any CCL season from 2011 to 2026.
-              </p>
+              <span class="kicker">CCL 2026 SEASON</span>
+              <h2>Scorecards &amp; Results</h2>
             </div>
-            <select
-              id="pt-year"
-              aria-label="Select Points Table season"
-            ></select>
+            <div class="filter-pills" id="matchFilters">
+              <button type="button" class="pill active" data-filter="all">All Matches</button>
+              <button type="button" class="pill" data-filter="Knockout">Knockouts</button>
+              <button type="button" class="pill" data-filter="League">League Stage</button>
+            </div>
           </div>
-          <div class="year-pills" id="pt-year-btns"></div>
-          <div class="champ-bar" id="pt-champ"></div>
-          <div class="tbl-wrap">
-            <table class="tbl">
+          <div class="matches-grid" id="matchesGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!--PAGE 5: POINTS TABLE-->
+    <section class="page-view" data-page="points">
+      <div class="page-banner">
+        <div class="container">
+          <span class="breadcrumb"><a href="#home" data-nav="home"></a>Points Table</span>
+          <h1>Points Table &amp; Standings</h1>
+        </div>
+      </div>
+
+      <div class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <span class="kicker">SEASON STANDINGS</span>
+              <h2>League Table</h2>
+            </div>
+            <select id="seasonSelect" class="pill" aria-label="Select Season"></select>
+          </div>
+          <div id="seasonMeta" class="season-meta-box"></div>
+          <div class="table-wrap">
+            <table class="points-table">
               <thead>
                 <tr>
-                  <th>#</th>
+                  <th>Pos</th>
                   <th>Team</th>
-                  <th>Matches</th>
-                  <th>Won</th>
-                  <th>Lost</th>
-                  <th>Points</th>
+                  <th>M</th>
+                  <th>W</th>
+                  <th>L</th>
                   <th>NRR</th>
+                  <th>Pts</th>
                 </tr>
               </thead>
-              <tbody id="pt-body"></tbody>
+              <tbody id="pointsTableBody"></tbody>
             </table>
           </div>
+          <p class="table-footnote">Top 4 teams qualify for the Semi-Finals. D/L method applies in rain-affected matches.</p>
+        </div>
+      </div>
+    </section>
+
+    <!--PAGE 6: PLAYER STATS -->
+    <section class="page-view" data-page="stats">
+      <div class="page-banner">
+        <div class="container">
+          <span class="breadcrumb"><a href="#home" data-nav="home"></a>Stats</span>
+          <h1>Player Stats &amp; Leaderboards</h1>
         </div>
       </div>
 
-      <!-- 5. STATS (EVERY YEAR 2011–2026) -->
-      <div class="view" id="v-stats">
-        <div class="wrap page-pad">
-          <div class="hd">
+      <div class="section">
+        <div class="container">
+          <div class="section-head">
             <div>
-              <h2 class="page-title">Season Player Stats</h2>
-              <p class="sub" id="st-subtitle">
-                Top run scorers, wicket takers, and MVP rankings across every
-                CCL season.
-              </p>
+              <span class="kicker">TOURNAMENT LEADERS</span>
+              <h2>Batters, Bowlers &amp; MVP</h2>
             </div>
-            <select id="st-year" aria-label="Select Stats season"></select>
+            <div class="stats-controls">
+              <select id="statsSeasonSelect" class="pill" aria-label="Select Stats Season"></select>
+              <div class="filter-pills" id="statsTabs">
+                <button type="button" class="pill active" data-stat="batters">Batters</button>
+                <button type="button" class="pill" data-stat="bowlers">Bowlers</button>
+                <button type="button" class="pill" data-stat="rankings">MVP Ranking</button>
+              </div>
+            </div>
           </div>
-          <div class="year-pills" id="st-year-btns"></div>
-          <div class="champ-bar" id="st-champ"></div>
-          <div class="stats" id="all-stats"></div>
+          <div class="stats-list" id="statsList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 7: MERCH STORE -->
+    <section class="page-view" data-page="merch">
+      <div class="page-banner">
+        <div class="container">
+          <span class="breadcrumb"><a href="#home" data-nav="home"></a>Merchandise</span>
+          <h1>Official CCL Fan Store</h1>
         </div>
       </div>
 
-      <!-- 6. ARCHIVE -->
-      <div class="view" id="v-archive">
-        <div class="wrap page-pad">
-          <div class="hd">
-            <h2 class="page-title">The Archive</h2>
-            <a
-              class="btn"
-              href="https://www.youtube.com/@ccl/videos"
-              target="_blank"
-              rel="noopener"
-              >Open YouTube Channel</a
-            >
-          </div>
-          <div class="filters" role="search">
-            <select id="fs" aria-label="Season"></select>
-            <select id="ft" aria-label="Team"></select>
-            <select id="ff" aria-label="Format"></select>
-            <input
-              type="search"
-              id="fq"
-              placeholder="Search videos"
-              aria-label="Search videos"
-            />
-            <button class="btn" id="fr" type="button">Reset</button>
-          </div>
-          <p id="count" class="sub" style="margin-bottom: 14px"></p>
-          <div class="grid" id="arch"></div>
-          <p class="empty" id="none" hidden>
-            No videos match these filters. Press Reset to see all videos.
-          </p>
-        </div>
-      </div>
-
-      <!-- 7. NEWS -->
-      <div class="view" id="v-news">
-        <div class="wrap page-pad">
-          <div class="hd">
+      <div class="section">
+        <div class="container">
+          <div class="section-head">
             <div>
-              <h2 class="page-title">Latest News &amp; Updates</h2>
-              <p class="sub">
-                Official tournament stories, captain announcements, and Wild
-                Card 2027 updates.
-              </p>
+              <span class="kicker">TEAM GEAR</span>
+              <h2>Jerseys &amp; Caps</h2>
+            </div>
+            <div class="filter-pills" id="merchFilters">
+              <button type="button" class="pill active" data-merch="all">All Gear</button>
+              <button type="button" class="pill" data-merch="Jersey">Jerseys</button>
+              <button type="button" class="pill" data-merch="Cap">Caps</button>
             </div>
           </div>
-          <div class="news-grid" id="news-list"></div>
+          <div class="merch-grid" id="merchGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PAGE 8: NEWS -->
+    <section class="page-view" data-page="news">
+      <div class="page-banner">
+        <div class="container">
+          <span class="breadcrumb"><a href="#home" data-nav="home"></a>News</span>
+          <h1>Latest CCL News</h1>
         </div>
       </div>
 
-      <!-- 8. MERCHANDISE (TEAM JERSEYS & CAPS) -->
-      <div class="view" id="v-merch">
-        <div class="wrap page-pad">
-          <div class="hd">
-            <div>
-              <h2 class="page-title">Official CCL Merchandise</h2>
-              <p class="sub">
-                Official 2026–2027 Team Jerseys and Team Caps for all 8
-                franchises.
-              </p>
-            </div>
-            <button class="btn red" type="button" id="open-cart-2">
-              View Cart (<span id="cart-count-2">0</span>)
-            </button>
-          </div>
+      <div class="section">
+        <div class="container">
+          <div class="news-grid" id="newsGrid"></div>
+        </div>
+      </div>
+    </section>
 
-          <div class="filters">
-            <select id="mf-type" aria-label="Filter by product type">
-              <option value="">All Products (Jerseys &amp; Caps)</option>
-              <option value="Jersey">Team Jerseys</option>
-              <option value="Cap">Team Caps</option>
-            </select>
-            <select
-              id="mf-team"
-              aria-label="Filter merchandise by team"
-            ></select>
-            <button class="btn" id="mf-reset" type="button">Reset</button>
-          </div>
-
-          <div class="row" id="merch-grid"></div>
+    <!--  PAGE 9: VIDEOS -->
+    <section class="page-view" data-page="videos">
+      <div class="page-banner">
+        <div class="container">
+          <span class="breadcrumb"><a href="#home" data-nav="home">Home</a> / Videos</span>
+          <h1>Match Highlights &amp; Videos</h1>
         </div>
       </div>
 
-      <!-- 9. ABOUT US -->
-      <div class="view" id="v-about">
-        <div class="wrap page-pad">
-          <div class="hd">
-            <div>
-              <h2 class="page-title">About Celebrity Cricket League</h2>
-              <p class="sub">
-                Where India’s film industries unite on the cricket pitch.
-              </p>
-            </div>
-            <button class="btn red" type="button" data-open-wc>
-              Register for Wild Card 2027
-            </button>
-          </div>
-
-          <div class="about-grid">
-            <div class="panel">
-              <h2>Our Story</h2>
-              <p class="about-p">
-                Founded in 2011, the Celebrity Cricket League (CCL) brings
-                together non-professional men’s cricket teams made up of film
-                actors from eight major regional cinema industries across India:
-                Hindi, Kannada, Telugu, Tamil, Malayalam, Bengali, Punjabi, and
-                Bhojpuri.
-              </p>
-              <p class="about-p">
-                Blending stadium-packed T20 cricket with star-studded
-                entertainment, CCL matches are broadcast nationally on
-                JioHotstar and attract millions of viewers across India and
-                worldwide.
-              </p>
-            </div>
-            <div class="panel">
-              <h2>Quick Facts</h2>
-              <ul class="fact-list">
-                <li>
-                  <b>Founded:</b> 2011 (11 completed seasons through 2026)
-                </li>
-                <li><b>Format:</b> T20 Cricket (8 Franchise Teams)</li>
-                <li><b>Reigning Champions:</b> Karnataka Bulldozers (2026)</li>
-                <li>
-                  <b>Most Titles:</b> Karnataka Bulldozers (3) &amp; Telugu
-                  Warriors (3)
-                </li>
-                <li><b>Broadcast Partner:</b> JioHotstar</li>
-                <li>
-                  <b>Upcoming Initiative:</b> CCL 2027 Pan-India Wild Card
-                  Trials
-                </li>
-              </ul>
-            </div>
-          </div>
-
-          <section class="blk" style="margin-top: 26px">
-            <div class="hd"><h2>Champions Roll of Honor (2011–2026)</h2></div>
-            <div class="tbl-wrap">
-              <table class="tbl">
-                <thead>
-                  <tr>
-                    <th>Season</th>
-                    <th>Year</th>
-                    <th>Champion</th>
-                    <th>Runner-Up</th>
-                    <th>Action</th>
-                  </tr>
-                </thead>
-                <tbody id="honor-body"></tbody>
-              </table>
-            </div>
-          </section>
+      <div class="section">
+        <div class="container">
+          <div class="videos-grid" id="videosGrid"></div>
         </div>
       </div>
-    </main>
+    </section>
 
-    <footer>
-      <div class="wrap">
-        <div>
-          <img
-            src="assets/CCLLogo.jpg"
-            alt="CCL"
-            onerror="this.style.display = 'none'"
-          />
-          <p style="margin-top: 10px">
-            Demo site. Content, team names, and logos belong to the Celebrity
-            Cricket League.
-          </p>
-        </div>
-        <div>
-          <h3>Teams</h3>
-          <div id="footer-teams"></div>
-        </div>
-        <div>
-          <h3>Quick Links</h3>
-          <a href="#teams">Teams</a>
-          <a href="#matches">Matches</a>
-          <a href="#points">Points Table (2011–2026)</a>
-          <a href="#stats">Player Stats (2011–2026)</a>
-          <a href="#merch">Merchandise Store</a>
-          <a href="#archive">Match Highlights</a>
-          <a href="#about">About Us</a>
+    <!-- PAGE 10: GALLERY -->
+    <section class="page-view" data-page="gallery">
+      <div class="page-banner">
+        <div class="container">
+          <span class="breadcrumb"><a href="#home" data-nav="home">Home</a> / Gallery</span>
+          <h1>Matchday Photo Gallery</h1>
         </div>
       </div>
-    </footer>
 
-    <!-- Video Player Modal -->
-    <dialog id="dlg">
-      <div class="dh">
-        <b id="dt"></b><button class="btn" id="dc" type="button">Close</button>
-      </div>
-      <iframe
-        id="fr2"
-        title="Video player"
-        allow="autoplay; encrypted-media; picture-in-picture"
-        allowfullscreen
-      ></iframe>
-    </dialog>
-
-    <!-- Team Squad Modal -->
-    <dialog id="squad-dlg" class="modal-box">
-      <div class="dh">
-        <b id="sq-title">Team Squad</b
-        ><button class="btn" id="sq-close" type="button">Close</button>
-      </div>
-      <div class="modal-body" id="sq-body"></div>
-    </dialog>
-
-    <!-- News Reader Modal -->
-    <dialog id="news-dlg" class="modal-box">
-      <div class="dh">
-        <b id="nw-title">News</b
-        ><button class="btn" id="nw-close" type="button">Close</button>
-      </div>
-      <div class="modal-body" id="nw-body"></div>
-    </dialog>
-
-    <!-- Merchandise Cart Modal -->
-    <dialog id="cart-dlg" class="modal-box">
-      <div class="dh">
-        <b>Your Merchandise Cart</b
-        ><button class="btn" id="cart-close" type="button">Close</button>
-      </div>
-      <div class="modal-body">
-        <div id="cart-items"></div>
-        <div class="cart-foot">
-          <div class="cart-total">Total: <span id="cart-total">₹0</span></div>
-          <button class="btn red" id="cart-checkout" type="button">
-            Place Demo Order
-          </button>
+      <div class="section">
+        <div class="container">
+          <div class="gallery-grid" id="galleryGrid"></div>
         </div>
-        <p id="cart-msg" class="ok-msg" hidden></p>
       </div>
-    </dialog>
+    </section>
+  </main>
 
-    <!-- Wild Cards 2027 -->
-    <dialog id="wc-dlg" class="modal-box">
-      <div class="dh">
-        <b>Wild Card 2027 Registration (₹1,499)</b
-        ><button class="btn" id="wc-close" type="button">Close</button>
+  <!-- Sponsors & Streaming Partner Bar -->
+  <section class="sponsors-bar">
+    <div class="container">
+      <div class="sponsor-tier">
+        <span class="tier-label">TITLE SPONSOR</span>
+        <div class="sponsor-logos">
+          <div class="sponsor-badge title-sponsor">A23 GAMES</div>
+        </div>
       </div>
-      <div class="modal-body">
-        <form id="wc-form" class="wc-form">
-          <label>Full Name
-            <input required type="text" id="wc-name" placeholder="Enter your full name"/>
-          </label>
-          <label>Phone Number
-            <input required type="tel" id="wc-phone" placeholder="10-digit mobile number"/>
-            </label>
-          <label>Email Address
-            <input  required  type="email" id="wc-email" placeholder="you@example.com"/>
-            </label>
-          <label> Preferred Regional Trials City
-            <select required id="wc-city">
-              <option value="">Select Trials City</option>
-              <option>Bengaluru Region Trials</option>
-              <option>Chennai Region Trials</option>
-              <option>Hyderabad Region Trials</option>
-              <option>Mumbai Region Trials</option>
-              <option>Delhi Region Trials</option>
-              <option>Kolkata (Bengal) Region Trials</option>
-              <option>Kochi (Kerala) Region Trials</option>
-              <option>Trivandrum (Kerala) Region Trials</option>
-              <option>Vijayawada Region Trials</option>
-              <option>Visakhapatnam Region Trials</option>
-              <option>Chandigarh Region Trials</option>
-            </select>
-          </label>
-          <label> Playing Role
-            <select required id="wc-role">
-              <option value="">Select Role</option>
-              <option>Batter</option>
-              <option>Bowler</option>
-              <option>All-Rounder</option>
-              <option>Wicket-Keeper</option>
-            </select>
-          </label>
-          <button class="btn red full-btn" type="submit">
-            Submit Registration ✅
-          </button>
-        </form>
-        <p id="wc-msg" class="ok-msg" hidden></p>
+
+      <div class="sponsor-tier">
+        <span class="tier-label">PREMIER PARTNERS</span>
+        <div class="sponsor-logos">
+          <div class="sponsor-badge">PARLE</div>
+          <div class="sponsor-badge">TOYOTA</div>
+          <div class="sponsor-badge">RUPAY</div>
+        </div>
       </div>
-    </dialog>
-      <script src="script.js"></script>
-  </body>
+
+      <div class="sponsor-tier streaming-tier">
+        <div class="streaming-box">
+          <span class="tier-label">BROADCAST PARTNER</span>
+          <img src="assets/StarSports-sponsor.png" alt="Star Sports" class="star-logo" onerror="this.style.display='none'" />
+        </div>
+        <div class="streaming-box hotstar-box">
+          <span class="tier-label">OFFICIAL DIGITAL STREAMING PARTNER</span>
+          <img src="assets/HotStar-sponsor.png" alt="Watch Live on JioHotstar" class="hotstar-logo" onerror="this.style.display='none'" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="social-links">
+          <a href="https://www.facebook.com/CCL/" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+          <a href="https://x.com/ccl" target="_blank" rel="noopener" aria-label="X">𝕏</a>
+          <a href="https://www.instagram.com/cclt20" target="_blank" rel="noopener" aria-label="Instagram">◎</a>
+          <a href="https://www.youtube.com/@ccl" target="_blank" rel="noopener" aria-label="YouTube">▶</a>
+        </div>
+
+        <div class="footer-logo">
+          <img src="assets/CCLLogo.jpg" alt="CCL Logo" onerror="this.style.display='none'" />
+          <span>CELEBRITY CRICKET LEAGUE</span>
+        </div>
+
+        <div class="app-badges">
+          <a href="#wildcard" class="store-pill" data-nav="wildcard">GET IT ON <strong>Google Play</strong></a>
+          <a href="#wildcard" class="store-pill" data-nav="wildcard">Download on <strong>App Store</strong></a>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>About</h4>
+          <ul>
+            <li><a href="#wildcard" data-nav="wildcard">Wild Card 2027</a></li>
+            <li><a href="#teams" data-nav="teams">CCL Franchises</a></li>
+            <li><a href="#news" data-nav="news">Latest News</a></li>
+            <li><a href="#gallery" data-nav="gallery">Photo Gallery</a></li>
+            <li><a href="#merch" data-nav="merch">Official Merchandise Store</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Guidelines</h4>
+          <ul>
+            <li><a href="#guideline" data-rule="format">Match Format (T20 &amp; 6-Over Powerplay)</a></li>
+            <li><a href="#guideline" data-rule="stage">Tournament Stage &amp; Qualification</a></li>
+            <li><a href="#guideline" data-rule="weather">Weather &amp; Rain Adjustments (D/L)</a></li>
+            <li><a href="#guideline" data-rule="wildcard">Wildcard Selection Trials (12-Ball Rule)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Teams</h4>
+          <ul id="footerTeamsList"></ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact Us</h4>
+          <p class="contact-line">Celebrity Cricket League Pvt. Ltd.<br />Jubilee Hills, Hyderabad, Telangana, India</p>
+          <p class="contact-line">Email: <a href="mailto:hello@ccl.in">hello@ccl.in</a></p>
+          <p class="contact-line">Phone: <a href="tel:+919505885533">+91-9505885533</a></p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>2026 © All Rights Reserved. Celebrity Cricket League (CCL Demo).</p>
+        <div class="legal-links">
+          <a href="#guideline" data-rule="format">Match Rules</a>
+          <span>|</span>
+          <a href="#guideline" data-rule="wildcard">Trial Terms</a>
+          <span>|</span>
+          <a href="#merch" data-nav="merch">Shipping Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="modal-backdrop" id="cartModal">
+    <div class="drawer">
+      <div class="drawer-head">
+        <h3>Your CCL shopping Cart</h3>
+        <button type="button" class="close-btn" id="closeCartBtn">✕</button>
+      </div>
+      <div class="drawer-body" id="cartItemsList"></div>
+      <div class="drawer-foot">
+        <div class="cart-total-row">
+          <span>Total Amount</span>
+          <strong id="cartTotal">₹0</strong>
+        </div>
+        <button type="button" class="btn btn-gold full-btn" id="checkoutBtn">Place Order</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Wild Card Registration Modal -->
+  <div class="modal-backdrop" id="wildcardModal">
+    <div class="modal-box">
+      <div class="drawer-head">
+        <h3>CCL 2027 Wild Card — Phase 2 Registration</h3>
+        <button type="button" class="close-btn" id="closeWildcardModal">✕</button>
+      </div>
+      <form id="wildcardForm" class="modal-form">
+        <label>Full Name
+          <input type="text" id="wcName" required placeholder="Enter your full name" />
+        </label>
+        <label>Mobile Number
+          <input type="tel" id="wcPhone" required placeholder="+91 98765 43210" />
+        </label>
+        <label>Preferred Trial City
+          <select id="wcCity" required>
+            <option value="">Select Trial Location</option>
+            <option>Hyderabad</option>
+            <option>Bengaluru</option>
+            <option>Chennai</option>
+            <option>Mumbai</option>
+            <option>Kolkata</option>
+            <option>Kochi</option>
+            <option>Trivandrum</option>
+            <option>Visakhapatnam</option>
+            <option>Vijayawada</option>
+            <option>Delhi</option>
+            <option>Lucknow</option>
+            <option>Patna</option>
+            <option>Ahmedabad</option>
+            <option>Chandigarh</option>
+            <option>Pune</option>
+          </select>
+        </label>
+        <label>Primary Role
+          <select id="wcRole" required>
+            <option value="All-Rounder">All-Rounder</option>
+            <option value="Batter">Batter</option>
+            <option value="Bowler">Bowler</option>
+            <option value="Wicketkeeper">Wicketkeeper</option>
+          </select>
+        </label>
+        <p class="form-note">Trial Format: 12 balls total (6 powerplay + 6 open field) evaluated by CCL coaches.</p>
+        <button type="submit" class="btn btn-gold full-btn">Confirm Registration (₹1,499)</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Guideline Details Modal -->
+  <div class="modal-backdrop" id="ruleModal">
+    <div class="modal-box">
+      <div class="drawer-head">
+        <h3 id="ruleModalTitle">CCL Official Guideline</h3>
+        <button type="button" class="close-btn" id="closeRuleModal">✕</button>
+      </div>
+      <div class="rule-modal-body" id="ruleModalBody"></div>
+    </div>
+  </div>
+
+ 
+  <div class="toast" id="toastBox"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
 </html>
