@@ -6,7 +6,6 @@ const V = [
   ["I8NHbrG4ONQ", "Karnataka Bulldozers vs Vels Chennai Kings | CCL Semi-Final 2", "2026-11-29", "Highlights", ["Karnataka Bulldozers", "Vels Chennai Kings"], [2026]],
   ["P7nMIXPGSho", "VELS Chennai Kings vs Mumbai Heroes Highlights | CCL 2026 - Match 12", "2026-01-27", "Highlights", ["Vels Chennai Kings", "Mumbai Heroes"], [2026]],
    ["NUsCuklN0nI", "Mumbai Heroes vs Kerala Strikers | Thrilling Match Highlights", "2026-11-25", "Highlights", ["Mumbai Heroes", "Kerala Strikers"], [2026]],
-  ["xVj1FUOVxj8", "Vikranth's Explosive 56 Runs in Just 30 Balls! | Chennai Rhinos", "2026-11-25", "Highlights", ["Vels Chennai Kings"], [2026]]
     ["Kj3qkzlTvBU", "Telugu Warriors vs Punjab De Sher Highlights | CCL 2026 – Match 4", "2026-01-17", "Highlights", ["Telugu Warriors", "Punjab De Sher"], [2026]],
 ];
 
