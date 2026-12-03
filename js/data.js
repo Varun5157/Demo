@@ -579,8 +579,8 @@ const CCL_DATA = {
   ],
 
   news: [
-    { date: "02 Feb 2026", title: "Karnataka Bulldozers Clinch CCL 2026 Trophy in Thrilling Final", summary: "Chasing 130 against Bengal Tigers, Karnataka Bulldozers sealed a clinical 6-wicket victory with 20 balls to spare." },
-    { date: "28 Jan 2026", title: "CCL 2027 Wild Card Phase 2 Trials Announced Across 15 Cities", summary: "Aspiring cricketers can now register for ₹1,499 to showcase their skills in the 12-ball selection trial." },
+    { date: "02 Feb 2026", title: "CCL 2027 Wild Card Phase 2 Trials Announced Across 15 Cities", summary: "Aspiring cricketers can now register for ₹1,499 to showcase their skills in the 12-ball selection trial." },
+    { date: "20 Dec 2026", title: "CCL 2027 Wild Card Phase 2 Trials Announced Across 15 Cities", summary: "Aspiring cricketers can now register for ₹1,499 to showcase their skills in the 12-ball selection trial." },
     { date: "15 Jan 2026", title: "Saqib Saleem Takes Charge as Mumbai Heroes Captain", summary: "Mumbai Heroes unveil their updated leadership group ahead of the return to standard 20-over T20 cricket." }
   ],
 

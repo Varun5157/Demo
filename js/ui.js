@@ -30,7 +30,7 @@ const CCL_UI = {
     window.scrollTo({ top: 0, behavior: "smooth" });
   },
 
-  // Converts "Vikranth Santhosh" -> "assets/players/vikranth-santhosh.jpg"
+  // "Vikranth Santhosh" -> "assets/players/vikranth-santhosh.jpg"
   getPlayerPhotoPath(name) {
     const slug = name
       .toLowerCase()
