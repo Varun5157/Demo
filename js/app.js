@@ -153,4 +153,13 @@ document.addEventListener("DOMContentLoaded", () => {
       CCL_UI.openGuideline(link.dataset.rule);
     });
   });
+
+  // 13. Play a video inside its card when the thumbnail is clicked
+ document.getElementById("videosGrid").addEventListener("click", (e) => {
+  const thumbBox = e.target.closest(".video-thumb");
+  // ignore clicks if there is no thumbnail, or the player is already open
+  if (!thumbBox || thumbBox.querySelector("iframe")) return;
+  CCL_UI.playVideo(thumbBox);
+  });
+
 });

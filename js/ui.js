@@ -144,7 +144,6 @@ const CCL_UI = {
           <span class="sub-note">Captain: <strong>${team.captain}</strong> • ${team.squad.length} Listed Players</span>
         </div>
       </div>
-      <a href="#merch" class="btn btn-gold" data-nav="merch">Shop ${team.shortName} Merch</a>
     `;
 
     grid.innerHTML = team.squad
@@ -344,21 +343,49 @@ const CCL_UI = {
     }
 
     if (videosGrid) {
-      videosGrid.innerHTML = CCL_DATA.videos
-        .map(
-          (v) => `
-          <div class="video-card">
-            <div class="video-thumb">
-              <span class="play-circle">▶</span>
-            </div>
-            <span class="news-date">Duration: ${v.duration}</span>
-            <h4>${v.title}</h4>
-            <p>${v.desc}</p>
+  videosGrid.innerHTML = CCL_DATA.videos
+    .map((v) => {
+      // "2026-02-01" -> "01 Feb 2026"
+      const niceDate = new Date(v.date).toLocaleDateString("en-IN", {
+        day: "2-digit",
+        month: "short",
+        year: "numeric"
+      });
+
+      return `
+        <div class="video-card">
+          <div class="video-thumb" data-video="${v.youtubeId}">
+            <img
+              src="https://img.youtube.com/vi/${v.youtubeId}/hqdefault.jpg"
+              alt="${v.title}"
+              loading="lazy"
+            />
+            <button type="button" class="play-circle" aria-label="Play ${v.title}">▶</button>
           </div>
-        `
-        )
-        .join("");
-    }
+          <span class="news-date">${niceDate}</span>
+          <h4>${v.title}</h4>
+          <p>${v.desc}</p>
+        </div>
+      `;
+    })
+    .join("");
+}
+
+    // if (videosGrid) {
+    //   videosGrid.innerHTML = CCL_DATA.videos
+    //     .map((v) => `
+    //       <div class="video-card">
+    //         <div class="video-thumb">
+    //           <span class="play-circle">▶</span>
+    //         </div>
+    //         <span class="news-date">Duration: ${v.duration}</span>
+    //         <h4>${v.title}</h4>
+    //         <p>${v.desc}</p>
+    //       </div>
+    //     `
+    //     )
+    //     .join("");
+    // }
 
     if (galleryGrid) {
       galleryGrid.innerHTML = CCL_DATA.gallery
@@ -373,6 +400,19 @@ const CCL_UI = {
         .join("");
     }
   },
+
+  // Swap the thumbnail for the real YouTube player (only when clicked)
+ playVideo(thumbBox) {
+  const id = thumbBox.dataset.video;
+  thumbBox.innerHTML = `
+    <iframe
+      src="https://www.youtube.com/embed/${id}?autoplay=1&rel=0"
+      title="CCL match highlights"
+      allow="autoplay; encrypted-media; picture-in-picture; fullscreen"
+      allowfullscreen
+    ></iframe>
+  `;
+ },
 
   openGuideline(ruleKey) {
     const rule = CCL_DATA.guidelines[ruleKey];

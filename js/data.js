@@ -1,6 +1,15 @@
 /*
   All tournament data for CCL 
 */
+const V = [
+  ["0SS-GwA6fPw", "Karnataka Bulldozers vs Bengal Tigers Highlights | CCL 2026 - Grand Final", "2026-02-01", "Highlights", ["Karnataka Bulldozers", "Bengal Tigers"], [2026]],
+  ["I8NHbrG4ONQ", "Karnataka Bulldozers vs Vels Chennai Kings | CCL Semi-Final 2", "2026-11-29", "Highlights", ["Karnataka Bulldozers", "Vels Chennai Kings"], [2026]],
+  ["P7nMIXPGSho", "VELS Chennai Kings vs Mumbai Heroes Highlights | CCL 2026 - Match 12", "2026-01-27", "Highlights", ["Vels Chennai Kings", "Mumbai Heroes"], [2026]],
+   ["NUsCuklN0nI", "Mumbai Heroes vs Kerala Strikers | Thrilling Match Highlights", "2026-11-25", "Highlights", ["Mumbai Heroes", "Kerala Strikers"], [2026]],
+  ["xVj1FUOVxj8", "Vikranth's Explosive 56 Runs in Just 30 Balls! | Chennai Rhinos", "2026-11-25", "Highlights", ["Vels Chennai Kings"], [2026]]
+  
+];
+
 const CCL_DATA = {
   teams: [
     {
@@ -584,11 +593,19 @@ const CCL_DATA = {
     { date: "15 Jan 2026", title: "Saqib Saleem Takes Charge as Mumbai Heroes Captain", summary: "Mumbai Heroes unveil their updated leadership group ahead of the return to standard 20-over T20 cricket." }
   ],
 
-  videos: [
-    { duration: "08:42", title: "CCL 2026 Final Highlights: Bengal Tigers vs Karnataka Bulldozers", desc: "Full match highlights from the championship clash." },
-    { duration: "05:19", title: "Vikranth Santhosh's Tournament-Topping 322 Runs Montage", desc: "Every boundary and six from the leading run-scorer of CCL 2026." },
-    { duration: "03:45", title: "Wild Card Phase 2 Trials: How the 12-Ball Selection Works", desc: "Coaches explain the 6 powerplay + 6 open-field ball evaluation." }
-  ],
+  // videos: [
+  //   { duration: "08:42", title: "CCL 2026 Final Highlights: Bengal Tigers vs Karnataka Bulldozers", desc: "Full match highlights from the championship clash." },
+  //   { duration: "05:19", title: "Vikranth Santhosh's Tournament-Topping 322 Runs Montage", desc: "Every boundary and six from the leading run-scorer of CCL 2026." },
+  //   { duration: "03:45", title: "Wild Card Phase 2 Trials: How the 12-Ball Selection Works", desc: "Coaches explain the 6 powerplay + 6 open-field ball evaluation." }
+  // ],
+
+  // Turn each row of V into an object the UI can use
+videos: V.map(([youtubeId, title, date, category, teams]) => ({
+  youtubeId,
+  title,
+  date,
+  desc: `${category} • ${teams.join(" vs ")}`
+})),
 
   gallery: [
     { img: "assets/WildCardLogo.jpg", caption: "CCL Wild Card Phase 2 Trials Official Announcement" },
