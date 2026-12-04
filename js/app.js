@@ -1,16 +1,15 @@
-// popup video
-const introBox = document.getElementById("introBox");
-const introVideo = document.getElementById("introVideo");
-const skipBtn = document.getElementById("skipBtn");
-
-function closeIntro() {
-  introBox.classList.add("hide");
-  setTimeout(() => introBox.remove(), 600);
+// popup
+function showpopup{
+  document.getElementById("wildcardpopup").classList.add("open");
 }
-introVideo.addEventListener("ended", closeIntro);
-skipBtn.addEventListener("click", closeIntro);
-introVideo.addEventListener("error", closeIntro);
-introVideo.play().catch(closeIntro);
+function hidepopup(){
+  documnet.getElementById("wildcardpopup").classList.remove("open");
+}
+showpopup();
+document.getElementById("WildcardBox").addEventListener("click", (e) => {
+  hidepop();
+  wildcardpopup.classList.remove("open");
+});
 
 /* page connect  */
 document.addEventListener("DOMContentLoaded", () => {

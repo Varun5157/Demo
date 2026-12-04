@@ -10,7 +10,17 @@
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- intropop video -->
+
+  <!-- wildcard poster popup -->
+  <div class="wildcard-popup" id="wildcardPopup">
+    <div class="wildcard-box" id="wildcardBox">
+      <button type="button" class="wildcard-close" id="wildcardClose" aria-label="close">✕</button>
+      <img src="assets/WildCardLogo.jpg" alt="CCL Wild Card Phase 2 Trials Live Now" />
+      <span class="hint-btn">Click to Register</span>
+    </div>
+  </div>
+
+  <!-- intrtopop video
   <div class="intro-box" id="introBox">
      <div class="intro-sb">
       <video id="introVideo" 
@@ -18,7 +28,7 @@
       src="assets/CCL_Final_Intro_Prototype.mp4" autoplay muted playsinline preload="auto"></video>
       <button type="button" class="skip-btn" id="skipBtn">skip ▶</button>
      </div>
-  </div>
+  </div> -->
 
   <!--Scrolling bar -->
   <div class="news-ticker">
@@ -47,10 +57,12 @@
       </a>
 
       <nav class="nav-links" id="navLinks">
-        <a href="#news" class="nav-item" data-nav="news">News</a>
-        <a href="#videos" class="nav-item" data-nav="videos">Videos</a>
-        <a href="#matches" class="nav-item" data-nav="matches">Matches</a>
         <a href="#teams" class="nav-item" data-nav="teams">Teams</a>
+        <a href="#matches" class="nav-item" data-nav="matches">Matches</a>
+        <a href="#points" class="nav-item" data-nav="points">Points Table</a>
+        <a href="#stats" class="nav-item" data-nav="stats">Stats</a>
+        <a href="#gallery" class="nav-item" data-nav="gallery">Gallery</a>
+        <a href="#news" class="nav-item" data-nav="news">News</a>
         <a href="#wildcard" class="nav-item highlight-link" data-nav="wildcard">Wild Card</a>
 
         <div class="dropdown">
@@ -58,9 +70,9 @@
             More <span class="caret">▾</span>
           </button>
           <div class="dropdown-menu" id="moreMenu">
-            <a href="#gallery" data-nav="gallery">Gallery</a>
-            <a href="#points" data-nav="points">Points Table</a>
-            <a href="#stats" data-nav="stats">Stats</a>
+             <a href="#about" data-nav="about">About</a>
+            <!--<a href="#points" data-nav="points">Points Table</a>
+            <a href="#stats" data-nav="stats">Stats</a> -->
             <a href="#merch" data-nav="merch">Merchandise</a>
           </div>
         </div>
