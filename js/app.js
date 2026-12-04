@@ -1,16 +1,3 @@
-// popup
-function showpopup(){
-  document.getElementById("wildcardPopup").classList.add("open");
-}
-function hidepopup(){
-  document.getElementById("wildcardPopup").classList.remove("open");
-}
-showpopup();
-document.getElementById("wildcardBox").addEventListener("click", (e) => {
-  hidepopup();
-  wildcardPopup.classList.remove("open");
-});
-
 /* page connect  */
 document.addEventListener("DOMContentLoaded", () => {
   // 1. Render all sections
@@ -186,8 +173,30 @@ document.addEventListener("DOMContentLoaded", () => {
   // 13. Play a video inside its card when the thumbnail is clicked
   document.getElementById("videosGrid").addEventListener("click", (e) => {
     const thumbBox = e.target.closest(".video-thumb");
-    // ignore clicks if there is no thumbnail, or the player is already open
     if (!thumbBox || thumbBox.querySelector("iframe")) return;
     CCL_UI.playVideo(thumbBox);
+  });
+  //14. Wildcard poster popup
+  const wildcardPopup = document.getElementById("wildcardPopup");
+
+  function showPopup() {
+    wildcardPopup.classList.add("open");
+  }
+  function hidePopup() {
+    wildcardPopup.classList.remove("open");
+  }
+  showPopup();
+
+  document.getElementById("wildcardClose").addEventListener("click", (e) => {
+    e.stopPropagation();
+    hidePopup();
+  });
+  document.getElementById("wildcardBox").addEventListener("click", (e) => {
+    hidePopup();
+    wildcardModal.classList.add("open");
+  });
+
+  wildcardPopup.addEventListener("click", (e) => {
+    if (e.target === wildcardPopup) hidePopup();
   });
 });
