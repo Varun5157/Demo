@@ -2,6 +2,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   // 1. Render all sections
   CCL_UI.renderHomeSnapshot();
+  CCL_UI.renderHomeHighlights();
   CCL_UI.renderTeams();
   CCL_UI.renderMatches("all");
   CCL_UI.initSeasonSelect();

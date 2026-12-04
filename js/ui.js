@@ -5,6 +5,29 @@ const CCL_UI = {
   selectedSeason: "2026",
   selectedStatTab: "batters",
 
+    // herobanner
+renderHomeHighlights() {
+  const box = document.getElementById("homeHighlights");
+  if (!box) return;
+  const latest = [...CCL_DATA.videos]
+    .sort((a, b) => new Date(b.date) - new Date(a.date))
+    .slice(0, 4);
+    box.innerHTML = latest
+    .map(
+      (v) => `
+      <a href="#videos" class="highlight-row" data-nav="videos">
+        <h4>${v.title}</h4>
+        <img
+          src="https://img.youtube.com/vi/${v.youtubeId}/hqdefault.jpg"
+          alt="${v.title}"
+          loading="lazy"
+        />
+      </a>
+    `
+    )
+    .join("");
+},
+
   // Switch active page view and highlight its navigation link
   showPage(pageName = "home") {
     const validPages = Array.from(document.querySelectorAll(".page-view")).map(
