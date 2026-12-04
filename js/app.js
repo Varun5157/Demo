@@ -1,6 +1,20 @@
+// popup video
+const introBox = document.getElementById("introBox");
+const introVideo = document.getElementById("introVideo");
+const skipBtn = document.getElementById("skipBtn");
+
+function closeIntro() {
+  introBox.classList.add("hide");
+  setTimeout(() => introBox.remove(), 600);
+}
+introVideo.addEventListener("ended", closeIntro);
+skipBtn.addEventListener("click", closeIntro);
+introVideo.addEventListener("error", closeIntro);
+introVideo.play().catch(closeIntro);
+
 /* page connect  */
 document.addEventListener("DOMContentLoaded", () => {
-  // 1. Render all sections 
+  // 1. Render all sections
   CCL_UI.renderHomeSnapshot();
   CCL_UI.renderTeams();
   CCL_UI.renderMatches("all");
@@ -19,7 +33,7 @@ document.addEventListener("DOMContentLoaded", () => {
   const mobileToggle = document.getElementById("mobileToggle");
   const navLinks = document.getElementById("navLinks");
 
-  // 3. Handle all page-switch clicks 
+  // 3. Handle all page-switch clicks
   document.addEventListener("click", (e) => {
     const navLink = e.target.closest("[data-nav]");
     if (navLink) {
@@ -72,7 +86,9 @@ document.addEventListener("DOMContentLoaded", () => {
   // 6. Match filter tabs
   document.getElementById("matchFilters").addEventListener("click", (e) => {
     if (!e.target.classList.contains("pill")) return;
-    document.querySelectorAll("#matchFilters .pill").forEach((b) => b.classList.remove("active"));
+    document
+      .querySelectorAll("#matchFilters .pill")
+      .forEach((b) => b.classList.remove("active"));
     e.target.classList.add("active");
     CCL_UI.renderMatches(e.target.dataset.filter);
   });
@@ -82,14 +98,18 @@ document.addEventListener("DOMContentLoaded", () => {
     CCL_UI.renderPointsTable(e.target.value);
   });
 
-  document.getElementById("statsSeasonSelect").addEventListener("change", (e) => {
-    CCL_UI.renderPointsTable(e.target.value);
-  });
+  document
+    .getElementById("statsSeasonSelect")
+    .addEventListener("change", (e) => {
+      CCL_UI.renderPointsTable(e.target.value);
+    });
 
   // 8. Player Stats tabs
   document.getElementById("statsTabs").addEventListener("click", (e) => {
     if (!e.target.classList.contains("pill")) return;
-    document.querySelectorAll("#statsTabs .pill").forEach((b) => b.classList.remove("active"));
+    document
+      .querySelectorAll("#statsTabs .pill")
+      .forEach((b) => b.classList.remove("active"));
     e.target.classList.add("active");
     CCL_UI.renderStats(e.target.dataset.stat);
   });
@@ -97,15 +117,21 @@ document.addEventListener("DOMContentLoaded", () => {
   // 9. Merch category filters
   document.getElementById("merchFilters").addEventListener("click", (e) => {
     if (!e.target.classList.contains("pill")) return;
-    document.querySelectorAll("#merchFilters .pill").forEach((b) => b.classList.remove("active"));
+    document
+      .querySelectorAll("#merchFilters .pill")
+      .forEach((b) => b.classList.remove("active"));
     e.target.classList.add("active");
     CCL_UI.renderMerch(e.target.dataset.merch);
   });
 
   // 10. Merch Bag drawer
   const cartModal = document.getElementById("cartModal");
-  document.getElementById("openCartBtn").addEventListener("click", () => cartModal.classList.add("open"));
-  document.getElementById("closeCartBtn").addEventListener("click", () => cartModal.classList.remove("open"));
+  document
+    .getElementById("openCartBtn")
+    .addEventListener("click", () => cartModal.classList.add("open"));
+  document
+    .getElementById("closeCartBtn")
+    .addEventListener("click", () => cartModal.classList.remove("open"));
   cartModal.addEventListener("click", (e) => {
     if (e.target === cartModal) cartModal.classList.remove("open");
   });
@@ -126,7 +152,9 @@ document.addEventListener("DOMContentLoaded", () => {
     btn.addEventListener("click", () => wildcardModal.classList.add("open"));
   });
 
-  document.getElementById("closeWildcardModal").addEventListener("click", () => wildcardModal.classList.remove("open"));
+  document
+    .getElementById("closeWildcardModal")
+    .addEventListener("click", () => wildcardModal.classList.remove("open"));
   wildcardModal.addEventListener("click", (e) => {
     if (e.target === wildcardModal) wildcardModal.classList.remove("open");
   });
@@ -142,7 +170,9 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // 12. Official Guidelines modal
   const ruleModal = document.getElementById("ruleModal");
-  document.getElementById("closeRuleModal").addEventListener("click", () => ruleModal.classList.remove("open"));
+  document
+    .getElementById("closeRuleModal")
+    .addEventListener("click", () => ruleModal.classList.remove("open"));
   ruleModal.addEventListener("click", (e) => {
     if (e.target === ruleModal) ruleModal.classList.remove("open");
   });
@@ -155,11 +185,10 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
   // 13. Play a video inside its card when the thumbnail is clicked
- document.getElementById("videosGrid").addEventListener("click", (e) => {
-  const thumbBox = e.target.closest(".video-thumb");
-  // ignore clicks if there is no thumbnail, or the player is already open
-  if (!thumbBox || thumbBox.querySelector("iframe")) return;
-  CCL_UI.playVideo(thumbBox);
+  document.getElementById("videosGrid").addEventListener("click", (e) => {
+    const thumbBox = e.target.closest(".video-thumb");
+    // ignore clicks if there is no thumbnail, or the player is already open
+    if (!thumbBox || thumbBox.querySelector("iframe")) return;
+    CCL_UI.playVideo(thumbBox);
   });
-
 });
