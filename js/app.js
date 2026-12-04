@@ -1,14 +1,14 @@
 // popup
-function showpopup{
-  document.getElementById("wildcardpopup").classList.add("open");
+function showpopup(){
+  document.getElementById("wildcardPopup").classList.add("open");
 }
 function hidepopup(){
-  documnet.getElementById("wildcardpopup").classList.remove("open");
+  document.getElementById("wildcardPopup").classList.remove("open");
 }
 showpopup();
-document.getElementById("WildcardBox").addEventListener("click", (e) => {
-  hidepop();
-  wildcardpopup.classList.remove("open");
+document.getElementById("wildcardBox").addEventListener("click", (e) => {
+  hidepopup();
+  wildcardPopup.classList.remove("open");
 });
 
 /* page connect  */
