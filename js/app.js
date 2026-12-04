@@ -193,7 +193,7 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   document.getElementById("wildcardBox").addEventListener("click", (e) => {
     hidePopup();
-    wildcardModal.classList.add("open");
+    wildcardForm.classList.add("open");
   });
 
   wildcardPopup.addEventListener("click", (e) => {
