@@ -2,6 +2,7 @@
 document.addEventListener("DOMContentLoaded", () => {
   // 1. Render all sections
   CCL_UI.renderHomeSnapshot();
+    CCL_UI.renderPastWinners();
   CCL_UI.renderHomeHighlights();
   CCL_UI.renderTeams();
   CCL_UI.renderMatches("all");
@@ -194,10 +195,33 @@ document.addEventListener("DOMContentLoaded", () => {
   });
   document.getElementById("wildcardBox").addEventListener("click", (e) => {
     hidePopup();
-    wildcardForm.classList.add("open");
+    CCL_UI.showPage("wildcard");
   });
 
   wildcardPopup.addEventListener("click", (e) => {
     if (e.target === wildcardPopup) hidePopup();
   });
+  // 15. Past Winners
+  const winnersTrack = document.getElementById("winnersTrack");
+  const winnersPrev = document.getElementById("winnersPrev");
+  const winnersNext = document.getElementById("winnersNext");
+
+  function scrollWinners(direction) {
+    const item = winnersTrack.querySelector(".winner-item");
+    if (!item) return;
+    const step = item.offsetWidth + 20;
+    winnersTrack.scrollBy({ left: direction * step, behavior: "smooth" });
+  }
+  // Disable arrow 
+  function updateWinnerArrows() {
+    const maxScroll = winnersTrack.scrollWidth - winnersTrack.clientWidth;
+    winnersPrev.disabled = winnersTrack.scrollLeft <= 2;
+    winnersNext.disabled = winnersTrack.scrollLeft >= maxScroll - 2;
+  }
+   winnersPrev.addEventListener("click", () => scrollWinners(-1));
+  winnersNext.addEventListener("click", () => scrollWinners(1));
+  winnersTrack.addEventListener("scroll", updateWinnerArrows);
+  window.addEventListener("resize", updateWinnerArrows);
+  updateWinnerArrows();
+
 });

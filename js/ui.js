@@ -116,6 +116,39 @@ renderHomeHighlights() {
         .join("");
     }
   },
+    // Builds one card per season: logo + champion name + year
+  renderPastWinners() {
+    const track = document.getElementById("winnersTrack");
+    if (!track) return;
+
+    // Newest season first: 2026, 2025, 2024 ...
+    const years = Object.keys(CCL_DATA.seasons).sort((a, b) => Number(b) - Number(a));
+
+    track.innerHTML = years
+      .map((year) => {
+        const season = CCL_DATA.seasons[year];
+
+        // Match the champion's name with our teams list to get its logo
+        const team = CCL_DATA.teams.find((t) => t.name === season.champion);
+        const teamClass = team ? `team-${team.id}` : "team-default";
+        const logo = team ? team.logo : "";
+        const fallback = this.getFallbackAvatar(season.champion);
+
+        return `
+          <div class="winner-item">
+            <div class="winner-card ${teamClass}">
+              <div class="winner-art">
+                <img src="${logo}" alt="${season.champion}" loading="lazy"
+                     onerror="this.onerror=null; this.src='${fallback}';" />
+              </div>
+              <div class="winner-name">${season.champion}</div>
+            </div>
+            <span class="winner-year">${year}</span>
+          </div>
+        `;
+      })
+      .join("");
+  },
 
   renderTeams() {
     const grid = document.getElementById("teamsGrid");

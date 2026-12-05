@@ -1539,3 +1539,128 @@ a {
     height: 320px;
   }
 }
+
+/* Past Winners (dark band + sliding cards) */
+.winners-section {
+  background: var(--navy-dark);
+  color: #fff;
+}
+
+.winners-section .section-head h2 {
+  color: #fff;
+}
+
+.winners-section .kicker {
+  color: var(--gold);
+}
+
+.winners-wrap {
+  position: relative;
+}
+
+.winners-track {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none; /* hide scrollbar in Firefox */
+  padding-bottom: 4px;
+}
+
+.winners-track::-webkit-scrollbar {
+  display: none; /* hide scrollbar in Chrome/Safari */
+}
+
+.winner-item {
+  flex: 0 0 280px;
+  scroll-snap-align: start;
+}
+
+.winner-card {
+  --c1: #1d4ed8;
+  --c2: #0c1844;
+  border-radius: 10px;
+  overflow: hidden;
+  background: linear-gradient(160deg, var(--c1) 0%, var(--c2) 100%);
+  transition: transform 0.2s;
+}
+
+.winner-card:hover {
+  transform: translateY(-4px);
+}
+
+.winner-art {
+  height: 150px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.winner-art img {
+  height: 96px;
+  width: 96px;
+  object-fit: contain;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.35));
+}
+
+.winner-name {
+  background: rgba(6, 13, 43, 0.82);
+  padding: 12px;
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.winner-year {
+  display: block;
+  margin-top: 10px;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+/* Team colours: tweak freely to match each logo */
+.team-karnataka { --c1: #dc2626; --c2: #f59e0b; }
+.team-bengal    { --c1: #ea580c; --c2: #1f2937; }
+.team-chennai   { --c1: #facc15; --c2: #1d4ed8; }
+.team-telugu    { --c1: #2563eb; --c2: #0c1844; }
+.team-kerala    { --c1: #be185d; --c2: #f59e0b; }
+.team-mumbai    { --c1: #0ea5e9; --c2: #1e3a8a; }
+.team-punjab    { --c1: #f97316; --c2: #7c2d12; }
+.team-bhojpuri  { --c1: #b91c1c; --c2: #3f0d12; }
+
+/* Side navigation buttons */
+.winners-arrow {
+  position: absolute;
+  top: 75px;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  background: #0a0f1f;
+  color: #fff;
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  z-index: 2;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+}
+
+.winners-arrow:first-child { left: -14px; }
+.winners-arrow:last-child  { right: -14px; }
+
+.winners-arrow:hover:not(:disabled) {
+  background: var(--gold);
+  color: #000;
+}
+
+.winners-arrow:disabled {
+  opacity: 0.25;
+  cursor: default;
+}
+
+@media (max-width: 768px) {
+  .winner-item { flex-basis: 240px; }
+  .winners-arrow:first-child { left: -6px; }
+  .winners-arrow:last-child  { right: -6px; }
+}
